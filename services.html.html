@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Services</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <h2>TechNova</h2>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('about') }}">About</a>
+        <a href="{{ url_for('services') }}">Services</a>
+        <a href="{{ url_for('contact') }}">Contact</a>
+    </nav>
+
+    <h1>Our Services</h1>
+
+    <h3>1. Web Development</h3>
+    <p>Creating modern and responsive websites.</p>
+
+    <h3>2. Software Development</h3>
+    <p>Developing useful software applications.</p>
+
+    <h3>3. UI/UX Design</h3>
+    <p>Designing user-friendly interfaces.</p>
+
+    <h3>4. IT Consulting</h3>
+    <p>Providing technology solutions.</p>
+
+    <a href="{{ url_for('contact') }}">Contact Us</a>
+</body>
+</html>

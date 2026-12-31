@@ -1,0 +1,63 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f6fc;
+    color: #222;
+    text-align: center;
+}
+
+nav {
+    background-color: #123c69;
+    padding: 20px;
+}
+
+nav h2 {
+    color: white;
+    display: inline;
+    margin-right: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #80d8ff;
+}
+
+.hero {
+    background-color: #dcecff;
+    padding: 70px 20px;
+}
+
+h1 {
+    color: #123c69;
+}
+
+.btn, button {
+    background-color: #123c69;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+section {
+    padding: 30px;
+}
+
+form {
+    margin: 30px auto;
+    max-width: 350px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
